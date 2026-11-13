@@ -1,0 +1,24 @@
+# Datasets (download separately: XNLI-1.0.zip, XNLI-MT-1.0.zip)
+XNLI-1.0/
+XNLI-MT-1.0/
+*.zip
+
+# Model checkpoints
+best_model/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
