@@ -1,0 +1,11 @@
+torch
+transformers
+huggingface_hub
+einops
+numpy
+pandas
+matplotlib
+tqdm
+requests
+filelock
+ipykernel
